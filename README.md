@@ -40,6 +40,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0035-search-insert-position](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0136-single-number) |
@@ -121,6 +122,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -155,6 +157,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
 ## Ternary Search
 |  |
