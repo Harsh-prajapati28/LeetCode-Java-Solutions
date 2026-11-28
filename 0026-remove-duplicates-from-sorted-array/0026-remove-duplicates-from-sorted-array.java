@@ -1,18 +1,15 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-       Set<Integer> set=new HashSet<>();
-        int i=0;
-        int j=0;
-        while(j<nums.length){
-            if(!set.contains(nums[j])){
-                set.add(nums[j]);
-                int temp=nums[j];
-                nums[j]=nums[i];
-                nums[i]=temp;
-                i++;
-            }
-            j++;
-        }
-        return (i);
+       int i=0;
+       int j=1;
+       int n=nums.length;
+       while(j<n){
+         if(nums[j-1]!=nums[j]){
+            i++;
+            nums[i]=nums[j];     
+         }
+         j++;
+       }
+        return i+1;
     }
 }
