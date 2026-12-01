@@ -73,6 +73,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2643-row-with-maximum-ones](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -173,6 +174,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0074-search-a-2d-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
+| [2643-row-with-maximum-ones](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2643-row-with-maximum-ones) |
 ## Ternary Search
 |  |
 | ------- |
