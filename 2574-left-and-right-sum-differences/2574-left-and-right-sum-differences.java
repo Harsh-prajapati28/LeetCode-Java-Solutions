@@ -9,7 +9,6 @@ class Solution {
             leftSum[i]=sum;
             sum+=nums[i];
         }
-     
         sum=0;
         for(int i=n-1;i>=0;i--){
             rightSum[i]=sum;
