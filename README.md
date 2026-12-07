@@ -131,6 +131,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2129-capitalize-the-title](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2129-capitalize-the-title) |
 ## Simulation
 |  |
 | ------- |
