@@ -2,23 +2,15 @@ class Solution {
     public int[] leftRightDifference(int[] nums) {
         int n=nums.length;
         int[] ans=new int[n];
-        int[] leftSum=new int[n];
-        int[] rightSum=new int[n];
         int sum=0;
-        for(int i=0;i<n;i++){
-            leftSum[i]=sum;
-            sum+=nums[i];
+        for(int k=0;k<nums.length;k++){
+            sum+=nums[k];
         }
-        sum=0;
-        for(int i=n-1;i>=0;i--){
-            rightSum[i]=sum;
-            sum+=nums[i];
-        }
-        for(int i:rightSum){
-            System.out.println(i);
-        }
-        for(int i=0;i<n;i++){
-            ans[i]=Math.abs(leftSum[i]-rightSum[i]);
+        int leftSum=0;
+        for(int i=0;i<nums.length;i++){
+            int rightSum=sum-leftSum-nums[i];
+            ans[i]=Math.abs(leftSum-rightSum);
+            leftSum+=nums[i];
         }
         return ans;
     }
