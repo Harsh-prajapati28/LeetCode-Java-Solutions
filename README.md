@@ -75,6 +75,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1991-find-the-middle-index-in-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2643-row-with-maximum-ones](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -153,6 +154,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Hash Table
 |  |
@@ -166,6 +168,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1394-find-lucky-integer-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2295-replace-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
