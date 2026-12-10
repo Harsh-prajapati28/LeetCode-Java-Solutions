@@ -80,6 +80,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [2643-row-with-maximum-ones](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2951-find-the-peaks](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2951-find-the-peaks) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3477-fruits-into-baskets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -325,4 +326,5 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
