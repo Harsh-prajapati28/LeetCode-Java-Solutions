@@ -1,21 +1,19 @@
 class Solution {
-    public void getSubSets(int[] nums,int i,List<Integer>list1,List<List<Integer>>ans){
+    public void getSubSets(int[] nums,int i,List<List<Integer>>ans,List<Integer> list){
         if(i==nums.length){
-            ans.add(new ArrayList<>(list1));
+            ans.add(new ArrayList<>(list));
             return;
         }
-        list1.add(nums[i]);
-        getSubSets(nums,i+1,list1,ans);
-        list1.remove(list1.size()-1);
-        getSubSets(nums,i+1,list1,ans);
-
+        list.add(nums[i]);
+       getSubSets(nums,i+1,ans,list);
+       list.remove(list.size()-1);
+       getSubSets(nums,i+1,ans,list);
 
     }
     public List<List<Integer>> subsets(int[] nums) {
-        int i=0;
-        List<Integer> list1=new ArrayList<>();
         List<List<Integer>> ans=new ArrayList<>();
-        getSubSets(nums,i,list1,ans);
+        List<Integer> list=new ArrayList<>();
+        getSubSets(nums,0,ans,list);
         return ans;
     }
 }
