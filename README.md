@@ -39,6 +39,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0033-search-in-rotated-sorted-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0048-rotate-image) |
@@ -172,6 +173,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -203,6 +205,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0074-search-a-2d-matrix) |
@@ -246,6 +249,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0078-subsets) |
@@ -349,4 +353,12 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
