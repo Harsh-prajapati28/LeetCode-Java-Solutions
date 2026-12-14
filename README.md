@@ -47,6 +47,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0136-single-number) |
@@ -144,6 +145,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -209,6 +211,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0048-rotate-image](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2643-row-with-maximum-ones) |
@@ -253,6 +256,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0039-combination-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0216-combination-sum-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -361,4 +365,8 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
