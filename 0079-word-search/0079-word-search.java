@@ -46,15 +46,13 @@ class Solution {
         if(isSafe( board, newrow, newcol,visited) && board[newrow][newcol] == word.charAt(sb.length())){
            left= solve(board,word,newrow,newcol,sb,visited);
         }
-        if(up || down || right || left) {
-            return true;
-    }
+        
 
         // Backtracking
         visited[row][col] = false;
         sb.deleteCharAt(sb.length() - 1);
 
-        return false;
+        return up || down || right || left;
     }
     public boolean exist(char[][] board, String word) {
         int row=board.length;
