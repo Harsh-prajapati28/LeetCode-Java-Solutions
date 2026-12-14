@@ -11,12 +11,11 @@ class Solution {
         visited[row][col]=true;
         sb.append(board[row][col]);
           if (sb.length() == word.length()) {
-            boolean found = sb.toString().equals(word);
-
+           
             visited[row][col] = false;
             sb.deleteCharAt(sb.length() - 1);
 
-            return found;
+            return true;
         }
         
         int newrow=row-1;
