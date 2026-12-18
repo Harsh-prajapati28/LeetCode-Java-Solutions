@@ -372,4 +372,12 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0203-remove-linked-list-elements) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
