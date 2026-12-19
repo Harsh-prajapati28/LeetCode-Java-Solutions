@@ -238,6 +238,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0283-move-zeroes](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0567-permutation-in-string) |
+| [0876-middle-of-the-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -377,6 +378,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
