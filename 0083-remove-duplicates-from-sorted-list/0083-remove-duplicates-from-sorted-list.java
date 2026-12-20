@@ -10,18 +10,15 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        HashSet<Integer> set=new HashSet<>();
-        ListNode prev=null;
-        ListNode temp=head;
-        while(temp!=null){
-            if(set.contains(temp.val)){
-                prev.next=temp.next;
+        ListNode curr=head;
+        while(curr!=null && curr.next!=null){
+            if(curr.val==curr.next.val){
+                curr.next=curr.next.next;
             }
             else{
-                set.add(temp.val);
-                prev=temp;
+                curr=curr.next;
             }
-            temp=temp.next;
+            
         }
         return head;
     }
