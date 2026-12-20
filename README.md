@@ -180,6 +180,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -237,6 +238,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0125-valid-palindrome](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0283-move-zeroes) |
@@ -383,6 +385,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
