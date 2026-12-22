@@ -11,17 +11,25 @@
  */
 public class Solution {
     public ListNode detectCycle(ListNode head) {
-        HashMap<ListNode,Boolean> map=new HashMap<>();
-        ListNode temp=head;
-        while(temp!=null){
-           if(!map.containsKey(temp)){
-              map.put(temp,true);
-           }
-           else{
-            return temp;
-           }
-           temp=temp.next;
-        }
-        return null;
+       ListNode fast=head;
+       ListNode slow=head;
+       boolean hasCycle=false;
+       while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
+             if(fast==slow){
+                hasCycle=true;
+                 break;
+             }
+       } 
+
+       if(!hasCycle) return null;
+
+       slow=head;
+       while(slow!=fast){
+        slow=slow.next;
+        fast=fast.next;
+       }
+       return slow;
     }
 }
