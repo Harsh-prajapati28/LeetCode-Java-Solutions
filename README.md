@@ -403,6 +403,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0206-reverse-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0328-odd-even-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
