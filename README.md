@@ -142,6 +142,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2485-find-the-pivot-integer](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2485-find-the-pivot-integer) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## String
 |  |
@@ -263,6 +264,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
@@ -411,6 +413,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
