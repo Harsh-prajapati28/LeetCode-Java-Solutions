@@ -14,26 +14,27 @@ class Solution {
         int prevVal=-1;
         int i=1;
         ListNode curr=head;
-        ArrayList<Integer>list=new ArrayList<>();
+        int firstCritical=-1;
+        int prevCritical=-1;
+        int minDistance=Integer.MAX_VALUE;
+        int maxDistance=-1;
         while(curr.next!=null){
             int nextVal=curr.next.val;
             if((curr.val<nextVal && curr.val<prevVal && prevVal!=-1)  || (curr.val>nextVal && curr.val>prevVal && prevVal!=-1)){
-                list.add(i);
+                if(firstCritical==-1){
+                    firstCritical=i;
+                }
+                else{
+                     maxDistance=i-firstCritical;
+                     minDistance=Math.min(minDistance,i-prevCritical);
+                }
+                prevCritical=i;
             }
             i++;
             prevVal=curr.val;
             curr=curr.next;
         }
-        if(list.size()>1){
-            ans[1]=list.get(list.size()-1)-list.get(0);
-        }
-        else{
-            ans[1]=-1;
-        }
-        int minDistance=Integer.MAX_VALUE;
-        for(int j=0;j<list.size()-1;j++){
-            minDistance=Math.min(minDistance,list.get(j+1)-list.get(j));
-        }
+        ans[1]=maxDistance;
         if(minDistance==Integer.MAX_VALUE)ans[0]=-1;
         else  ans[0]=minDistance;
         return ans;
