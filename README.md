@@ -267,6 +267,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Sliding Window
 |  |
@@ -330,6 +331,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -417,6 +419,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
 |  |
@@ -426,6 +429,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0203-remove-linked-list-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
