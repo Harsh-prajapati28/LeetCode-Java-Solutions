@@ -160,6 +160,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0443-string-compression](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0567-permutation-in-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1408-string-matching-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1408-string-matching-in-an-array) |
@@ -266,6 +267,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -369,6 +371,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Segment Tree
 |  |
@@ -449,4 +452,5 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
