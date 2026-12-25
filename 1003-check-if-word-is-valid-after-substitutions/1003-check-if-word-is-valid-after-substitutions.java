@@ -1,30 +1,25 @@
 class Solution {
     public boolean isValid(String s) {
         Stack<Character> st=new Stack<>();
-        int i=0;
-        while(i<s.length()){
+        for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
             if(ch=='c'){
-                if(!st.isEmpty() && st.peek()=='b'){
-                   char c= st.pop();
-                   if(!st.isEmpty() && st.peek()=='a'){
-                    st.pop();
-                   }
-                   else{
-                    st.push(c);
-                    st.push(ch);
-                   }
-
+                if(st.size()<2){
+                    return false;
                 }
-                else{
-                    st.push(ch);
+                if(st.peek()!='b'){
+                    return false;
                 }
+                st.pop();
+                if(st.peek()!='a'){
+                    return false;
+                }
+                st.pop();
             }
             else{
                 st.push(ch);
             }
-            i++;
         }
-        return (st.isEmpty());
+        return st.isEmpty();
     }
 }
