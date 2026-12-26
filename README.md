@@ -95,6 +95,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [3477-fruits-into-baskets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3866-first-unique-even-element) |
 | [3912-valid-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3912-valid-elements-in-an-array) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3917-count-indices-with-opposite-parity) |
@@ -181,6 +182,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3842-toggle-light-bulbs](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -205,6 +207,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3866-first-unique-even-element) |
 ## Divide and Conquer
 |  |
@@ -310,6 +313,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
