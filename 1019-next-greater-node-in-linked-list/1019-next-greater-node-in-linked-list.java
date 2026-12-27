@@ -33,16 +33,12 @@ class Solution {
         ListNode temp=head;
         int i=0;
         while(temp!=null){
-            if(st.isEmpty()){
-                st.push(new Pair(temp.val,i));
-            }
-            else{
                 while(!st.isEmpty() && st.peek().val<temp.val){
                     ans[st.peek().index]=temp.val;
                     st.pop();
                 }
                 st.push(new Pair(temp.val,i));
-            }
+            
             temp=temp.next;
             i++;
 
