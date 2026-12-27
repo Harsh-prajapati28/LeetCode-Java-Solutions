@@ -155,6 +155,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0058-length-of-last-word) |
+| [0071-simplify-path](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0151-reverse-words-in-a-string) |
@@ -275,6 +276,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
