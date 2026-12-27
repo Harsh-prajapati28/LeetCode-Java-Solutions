@@ -146,6 +146,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [2485-find-the-pivot-integer](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2485-find-the-pivot-integer) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3894-traffic-signal-color](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -171,6 +172,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2129-capitalize-the-title](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2129-capitalize-the-title) |
 | [2351-first-letter-to-appear-twice](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3894-traffic-signal-color](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -183,6 +185,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
