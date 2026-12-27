@@ -7,12 +7,10 @@ class Solution {
                 st.push(i);
             }
             else{
-                if(temperatures[st.peek()]<temperatures[i]){
                     while(!st.isEmpty() && temperatures[st.peek()]<temperatures[i]){
                         ans[st.peek()]=i-st.peek();
                          st.pop();
                     }
-                }
                 st.push(i);
             }
         }
