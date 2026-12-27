@@ -153,6 +153,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0125-valid-palindrome) |
@@ -221,6 +222,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0410-split-array-largest-sum) |
@@ -272,6 +274,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -459,5 +462,6 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
