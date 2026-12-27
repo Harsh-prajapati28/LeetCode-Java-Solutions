@@ -11,15 +11,12 @@ class Solution {
                 st.push(i);
             }
             else{
-                
                 st.pop();
-
                 if(!st.isEmpty()){
                     currLen=i-st.peek();
                     maxLen=Math.max(currLen,maxLen);
                 }
                 else{
-                    currLen=0;
                     st.push(i);
                 }
             }
