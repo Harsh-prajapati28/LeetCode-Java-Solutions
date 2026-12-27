@@ -1,26 +1,41 @@
 class Solution {
     public int longestValidParentheses(String s) {
-        Stack<Integer> st=new Stack<>();
-        st.push(-1);
-        int i=0;
         int maxLen=0;
-        int currLen=0;
-        while(i<s.length()){
+        int open=0;
+        int close=0;
+        for(int i=s.length()-1;i>=0;i--){
             char ch=s.charAt(i);
             if(ch=='('){
-                st.push(i);
+                open++;
             }
             else{
-                st.pop();
-                if(!st.isEmpty()){
-                    currLen=i-st.peek();
-                    maxLen=Math.max(currLen,maxLen);
-                }
-                else{
-                    st.push(i);
-                }
+                close++;
             }
-            i++;
+            if(close==open){
+               maxLen=Math.max(2*open,maxLen);
+            }
+            if(open>close){
+                open=0;
+                close=0;
+            }
+        }
+        open=0;
+        close=0;
+        for(int i=0;i<s.length();i++){
+              char ch=s.charAt(i);
+            if(ch=='('){
+                open++;
+            }
+            else{
+                close++;
+            }
+            if(close==open){
+               maxLen=Math.max(2*open,maxLen);
+            }
+            if(open<close){
+                open=0;
+                close=0;
+            }
         }
         return maxLen;
     }
