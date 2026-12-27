@@ -66,6 +66,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0739-daily-temperatures](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0867-transpose-matrix) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1051-height-checker](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -286,6 +287,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -356,6 +358,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0739-daily-temperatures](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
@@ -445,6 +448,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
