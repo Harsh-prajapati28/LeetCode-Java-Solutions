@@ -8,9 +8,7 @@ class BrowserHistory {
     }
     
     public void visit(String url) {
-        while(!forwardTabs.isEmpty()){
-            forwardTabs.pop();
-        }
+        forwardTabs=new ArrayDeque<>();
         currTabs.push(url);
     }
     
