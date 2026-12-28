@@ -75,6 +75,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1408-string-matching-in-an-array](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1408-string-matching-in-an-array) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1748-sum-of-unique-elements](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1748-sum-of-unique-elements) |
@@ -292,6 +293,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -453,6 +455,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0725-split-linked-list-in-parts](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -478,6 +481,7 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -488,8 +492,10 @@ https://leetcode.com/u/ZqMEitopr4/
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
+| [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
