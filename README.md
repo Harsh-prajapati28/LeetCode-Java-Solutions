@@ -163,6 +163,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0151-reverse-words-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0520-detect-capital) |
@@ -283,6 +284,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0071-simplify-path](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -356,6 +358,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
@@ -394,6 +397,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
