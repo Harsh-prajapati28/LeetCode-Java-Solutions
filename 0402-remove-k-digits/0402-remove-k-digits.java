@@ -22,11 +22,11 @@ class Solution {
           sb.append(st.pop());
        }
        sb.reverse();
-       int i=0;
-       while(i<sb.length()){
-        if(sb.charAt(i)!='0') break;
-         sb.deleteCharAt(i);
-       }
+       int i = 0;
+        while (i < sb.length() && sb.charAt(i) == '0') {
+            i++;
+        }
+        sb = new StringBuilder(sb.substring(i));
        if(sb.length()==0) return "0";
        return sb.toString();
 
