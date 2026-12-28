@@ -2,23 +2,23 @@ class Solution {
     public int[] asteroidCollision(int[] asteroids) {
         Deque<Integer> st=new ArrayDeque<>();
         for(int i=0;i<asteroids.length;i++){
-           boolean got=true;
+            boolean destroyed=false;
             while(!st.isEmpty() && st.peek()>0 && asteroids[i]<0){
-                if(Math.abs(asteroids[i])>=st.peek()){
-                    int prev = st.pop();
-
-                if (Math.abs(asteroids[i]) == prev) {
-                    got = false;
+                if(Math.abs(asteroids[i])==st.peek()){
+                    st.pop();
+                    destroyed=true;
                     break;
                 }
+                else if(Math.abs(asteroids[i])>st.peek()){
+                    st.pop();
                 }
                 else{
-                    got=false;
+                    destroyed=true;
                     break;
                 }
             }
-            if(got){
-                 st.push(asteroids[i]);
+            if(!destroyed){
+                st.push(asteroids[i]);
             }
         }
         int[] ans=new int[st.size()];
