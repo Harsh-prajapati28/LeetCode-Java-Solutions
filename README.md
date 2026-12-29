@@ -48,6 +48,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0074-search-a-2d-matrix](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0136-single-number) |
@@ -285,6 +286,7 @@ https://leetcode.com/u/ZqMEitopr4/
 | [0020-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
@@ -363,6 +365,7 @@ https://leetcode.com/u/ZqMEitopr4/
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
@@ -501,4 +504,8 @@ https://leetcode.com/u/ZqMEitopr4/
 | ------- |
 | [0901-online-stock-span](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/1472-design-browser-history) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Harsh-prajapati28/LeetCode-Java-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
