@@ -1,18 +1,16 @@
 class RecentCounter {
-    List<Integer> arr;
+    Deque<Integer> q;
     public RecentCounter() {
-       arr=new ArrayList<>();
+      q=new ArrayDeque<>();
     }
     
     public int ping(int t) {
-        arr.add(t);
-        int count=0;
-        int i=arr.size()-1;
-        while(i>=0 && arr.get(i)>=t-3000){
-            count++;
-            i--;
+        int limit=t-3000;
+        q.offer(t);
+        while( q.peek()<limit){
+            q.poll();
         }
-        return count;
+        return q.size();
     }
 }
 
