@@ -19,28 +19,25 @@ class Solution {
         if(root==null){
             return ans;
         }
-        Queue<TreeNode> q=new LinkedList<>();
-        q.offer(root);
-        q.offer(null);
-        List<Integer> list=new ArrayList<>();
-        while(!q.isEmpty()){
-            TreeNode front=q.poll();
-            if(front==null){
-                ans.add(list);
-                list=new ArrayList<>();
-                if(!q.isEmpty()){
-                    q.offer(null);
-                }
-            }
-            else{
-                list.add(front.val);
+        Queue<TreeNode> q1=new LinkedList<>();
+        Queue<TreeNode> q2=new LinkedList<>();
+        q1.offer(root);
+        while(!q1.isEmpty()){
+            List<Integer> list=new ArrayList<>();
+            while(!q1.isEmpty()){
+                TreeNode front=q1.poll();
                 if(front.left!=null){
-                    q.offer(front.left);
+                    q2.offer(front.left);
                 }
                 if(front.right!=null){
-                    q.offer(front.right);
+                    q2.offer(front.right);
                 }
+                list.add(front.val);
             }
+            ans.add(list);
+            Queue<TreeNode> temp=q1;
+            q1=q2;
+            q2=temp;
         }
         return ans;
 
